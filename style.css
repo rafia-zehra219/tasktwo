@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+    background-color: #fff9f4;
+    box-shadow: : 0 .5rem 1rem rgb(red, green, blue)a(0, 0, 0, .15);
+    
+}
+header nav{
+    box-shadow: 0.5rem 1rem rgba(rgb(6, 4, 4), green, blue, );
+}
+.logo{
+    width: 200px;
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    width: 100px;
+}
+
+.navlinks{
+    display: flex;
+    gap: 60px;
+}
+.navlinks li{
+    list-style: none;
+}
+.navlinks li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#nike{
+    color: #fd7e14;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+
+}
+.bar{
+    display: none;
+}
+.hero{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 30px;
+}
+.bigshoe{
+    width: 50%;
+}
+.bigshoe img{
+    width: 80%;
+}
+.hero h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 60px;
+    font-weight: 50px;
+     margin-top: 10px;
+    justify-content: center;
+    gap: 10px;
+}
+.hero #first{
+    color: #fd7e14;
+}
+.hero #second{
+    color: #363958
+}
+.hero p{
+    color: black;
+}
+.hero button{
+    outline: none;
+    border: none;
+    background: transparent;
+    background-color: royalblue;
+    padding: 10px;
+
+    text-transform: uppercase;
+    color: white;
+    border-radius: 10px;
+    width: 70px;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section {
+  max-width: 1100px;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.shoe-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 32%;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.price-row {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  color: red;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.btn {
+  background: #007bff;
+  color: white;
+  padding: 7px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #0056c7;
+}
+
+
+@media screen and (max-width:480px) {
+    .navlinks{
+        display: none;
+    }
+    .bar{
+        display: block;
+    }
+    .logo{
+        width: 183px;
+    }
+    .bigshoe{
+        width: 100%;
+    }
+    .bigshoe img{
+     width: 100%;
+    }
+    .hero{
+        padding: 10px 30px;
+    }
+    .hero h1{
+        font-size: 50px;
+    }
+    .hero p{
+        font-size: 15px;
+    }
+    .hero button{
+        width: 50%;
+    }
+     .card {
+    width: 48%;
+  }
+}
